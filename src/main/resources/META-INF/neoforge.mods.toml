@@ -1,0 +1,36 @@
+modLoader="javafml"
+loaderVersion="[4,5)"
+license="MIT"
+
+[[mods]]
+modId="msze_sleep"
+version="1.3.1"
+displayName="MS Insomnia & Gradual Sleep"
+authors="Motryn Studios"
+displayURL="https://github.com/MotrynStudios/ms-insomnia-gradual-sleep"
+logoFile="ms-insomnia-icon.png"
+description="Turn sleep into a gradual time-lapse with configurable insomnia, mid-night wake-ups, and recovery. Stress from near-death encounters and deaths can make it harder to sleep. Optional integrations support infection, Comforts, and horde warnings."
+
+[[mixins]]
+config="msze_sleep.mixins.json"
+
+[[dependencies.msze_sleep]]
+modId="minecraft"
+type="required"
+versionRange="[1.21.1,1.21.2)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.msze_sleep]]
+modId="neoforge"
+type="required"
+versionRange="[21.1.268,21.2)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.msze_sleep]]
+modId="comforts"
+type="optional"
+versionRange="[9.0.5,10)"
+ordering="AFTER"
+side="BOTH"
