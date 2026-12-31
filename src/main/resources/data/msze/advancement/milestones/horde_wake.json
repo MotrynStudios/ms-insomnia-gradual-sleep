@@ -1,0 +1,24 @@
+{
+  "parent": "msze:milestones/root",
+  "display": {
+    "icon": {
+      "id": "minecraft:bell"
+    },
+    "title": {
+      "text": "Thank You, Father, for Waking Me"
+    },
+    "description": {
+      "text": "Wake early because a horde is due the next day."
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": true
+  },
+  "criteria": {
+    "milestone": {
+      "trigger": "minecraft:impossible",
+      "conditions": {}
+    }
+  }
+}
