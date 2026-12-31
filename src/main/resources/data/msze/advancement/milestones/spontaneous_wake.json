@@ -1,0 +1,23 @@
+{
+  "parent": "msze:milestones/root",
+  "display": {
+    "icon": {
+      "id": "minecraft:amethyst_shard"
+    },
+    "title": {
+      "text": "Who Woke Me Up?"
+    },
+    "description": {
+      "text": "Wake up in the middle of the night for no apparent reason."
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": true
+  },
+  "criteria": {
+    "milestone": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}
